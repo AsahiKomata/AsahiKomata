@@ -8,8 +8,6 @@ Developing real-time perception and visualization technologies through deep lear
 - Augmented reality for ultrasound-guided puncture assistance
 - In situ visualization using Meta Quest 3
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AsahiKomata&theme=tokyonight&layout=compact)
-
 **Skill Levels**
 
 - **Core Skills:** Technologies I regularly use in research and development
@@ -44,3 +42,9 @@ Developing real-time perception and visualization technologies through deep lear
 ### Prior Experience
 
 ![Cloud and Development Prior Experience](https://skillicons.dev/icons?i=gcp,cloudflare,sqlite,raspberrypi,vercel,figma&perline=9)
+
+## 📊 Contributions
+
+<p align="center">
+  <img src="./profile-3d-contrib/profile-teal.svg" width="80%" alt="3D contribution calendar">
+</p>
