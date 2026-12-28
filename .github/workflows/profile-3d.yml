@@ -20,16 +20,10 @@ jobs:
           SETTING_JSON: .github/profile-3d-settings.json
       - name: Remove language chart and star/fork counts
         run: python3 .github/trim_3d.py profile-3d-contrib/profile-teal.svg profile-3d-contrib/profile-teal.svg --compact
-      - uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            snake/snake.svg?color_snake=#256a6f&color_dots=#e8eff0,#a9d5d7,#75bbbf,#48a0a5,#256a6f
-            snake/snake-dark.svg?color_snake=#d2f7f1&color_dots=#1b2830,#2c686d,#48a0a5,#74c6c8,#b5efeb
       - name: Commit and push
         run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
-          git add profile-3d-contrib snake
+          git add profile-3d-contrib
           git diff --cached --quiet || git commit -m "Update 3D contributions"
           git push

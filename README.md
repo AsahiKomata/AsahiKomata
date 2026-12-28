@@ -50,10 +50,3 @@ Developing real-time perception and visualization technologies through deep lear
 <p align="center">
   <img src="./profile-3d-contrib/profile-teal.svg" width="80%" alt="3D contribution calendar">
 </p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./snake/snake-dark.svg">
-    <img src="./snake/snake.svg" width="80%" alt="Snake eating my contribution graph">
-  </picture>
-</p>
