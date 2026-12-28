@@ -10,7 +10,7 @@ Developing real-time perception and visualization technologies through deep lear
 - In situ visualization using Meta Quest 3
 - Blood vessel extraction from ultrasound images using classical image processing and deep learning
 
-**Skill Levels**
+## 🛠️ Skill Levels
 
 - **Core Skills:** Technologies I regularly use in research and development
 - **Prior Experience:** Technologies I have used in projects, seminars, or hands-on coursework
@@ -49,4 +49,11 @@ Developing real-time perception and visualization technologies through deep lear
 
 <p align="center">
   <img src="./profile-3d-contrib/profile-teal.svg" width="80%" alt="3D contribution calendar">
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./snake/snake-dark.svg">
+    <img src="./snake/snake.svg" width="80%" alt="Snake eating my contribution graph">
+  </picture>
 </p>
