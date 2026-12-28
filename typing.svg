@@ -1,9 +1,9 @@
 <!-- https://github.com/DenverCoder1/readme-typing-svg/ -->
 <svg xmlns='http://www.w3.org/2000/svg'
     xmlns:xlink='http://www.w3.org/1999/xlink'
-    viewBox='0 0 460 40'
+    viewBox='0 0 540 48'
     style='background-color: #00000000;'
-    width='460px' height='40px'>
+    width='540px' height='48px'>
 
     <style>
 @font-face {
@@ -19,9 +19,9 @@
                             <!-- Single line -->
                                 <animate id='d0' attributeName='d' begin='0s;d0.end'
                     dur='8000ms' fill='remove'
-                    values='m0,20 h0 ; m0,20 h460 ; m0,20 h460 ; m0,20 h0' keyTimes='0;0.3;0.925;1' />
+                    values='m0,24 h0 ; m0,24 h540 ; m0,24 h540 ; m0,24 h0' keyTimes='0;0.3;0.925;1' />
                     </path>
-    <text font-family='"Fira Code", monospace' fill='#48A0A5' font-size='24'
+    <text font-family='"Fira Code", monospace' fill='#48A0A5' font-size='28'
         dominant-baseline='middle'
         x='0%' text-anchor='start'
         letter-spacing='normal'>

@@ -1,5 +1,3 @@
-# About Me
-
 <img src="./typing.svg" alt="AR × Medical Imaging × AI">
 
 ## 🔬 Research
