@@ -1,7 +1,6 @@
 # About Me
 
-AR × Medical Imaging × AI  
-Developing real-time perception and visualization technologies through deep learning and image processing.
+<img src="./typing.svg" alt="AR × Medical Imaging × AI">
 
 ## 🔬 Research
 
