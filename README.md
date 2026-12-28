@@ -5,8 +5,10 @@ Developing real-time perception and visualization technologies through deep lear
 
 ## 🔬 Research
 
-- Augmented reality for ultrasound-guided puncture assistance
+**Augmented reality for ultrasound-guided puncture assistance**
+
 - In situ visualization using Meta Quest 3
+- Blood vessel extraction from ultrasound images using classical image processing and deep learning
 
 **Skill Levels**
 
